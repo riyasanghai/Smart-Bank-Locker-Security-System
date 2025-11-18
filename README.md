@@ -14,4 +14,7 @@ WorkFlow
 - load cell measures real time actual weight.
 - if the entered weight is more than the actual weight then theft alarm is triggered.
 - or if the entered weight is less than actual weight but the weight removed is more than entered the alarm is triggered.
-- LCD displays system status. 
+- LCD displays system status.
+
+3D printing 
+- for the HX711 load sensor, the weight measuring plate was 3d printed, the 3d printed model was designed on tinkercad. 
